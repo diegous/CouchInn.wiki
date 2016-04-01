@@ -7,3 +7,9 @@
 
 ## Martes 22/3/16
 *  Entrevista nro 1: [link](https://drive.google.com/open?id=0BzzLWiSYYV7JUkhrczVVbTJvbm8)
+
+## Jueves 31/3/16
+*  Segunda entrevista con el cliente.
+
+## Viernes 1/4/16
+*  Se crea la entrevista para usuarios registrados: [link](https://docs.google.com/forms/d/1MXuiBd8743LJ1bYqsRC_SFckxAcnJzwo8fTkLZMxGQc/viewform)
