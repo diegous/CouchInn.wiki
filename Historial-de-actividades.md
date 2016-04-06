@@ -23,5 +23,5 @@
 *  Se crea el cuestionario de requisitos no funcionales: [link](http://goo.gl/forms/KyYqM2Ob3d)
 
 ## Miércoles 6/4/16
-*  Se sube a esta wiki la transcripción de la segunda entrevista.
+*  Se sube a esta wiki la transcripción de la segunda entrevista: [link](https://github.com/diegous/CouchInn/wiki/Entrevista-2-%28Transcripci%C3%B3n%29)
 *  Se crea la entrevista para usuario administrador: [link](https://docs.google.com/forms/d/1qfJMVohEiv231YohzMhyT6WfRvxGNywwJ99Qcog5jDo/viewform)
