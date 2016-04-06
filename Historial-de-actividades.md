@@ -10,7 +10,18 @@
 
 ## Jueves 31/3/16
 *  Segunda entrevista con el cliente.
+*  Audio de la entrevista: [link](https://drive.google.com/file/d/0BzzLWiSYYV7JWUZLTnF0QjRSNlE/view?usp=sharing)
 
 ## Viernes 1/4/16
-*  Se crea la entrevista para usuarios registrados: [link](https://docs.google.com/forms/d/1MXuiBd8743LJ1bYqsRC_SFckxAcnJzwo8fTkLZMxGQc/viewform)
+*  Se crea el cuestionario para perfil de usuarios registrados: [link](http://goo.gl/forms/wjP6Scs2NU)
+*  Se crea el cuestionario para perfil de usuario administrador: [link](http://goo.gl/forms/ZJSO6TcqC2)
+
+## Lunes 4/4/16
+*  Se transcribe la segunda entrevista.
+
+## Martes 5/4/16
+*  Se crea el cuestionario de requisitos no funcionales: [link](http://goo.gl/forms/KyYqM2Ob3d)
+
+## Miércoles 6/4/16
+*  Se sube a esta wiki la transcripción de la segunda entrevista.
 *  Se crea la entrevista para usuario administrador: [link](https://docs.google.com/forms/d/1qfJMVohEiv231YohzMhyT6WfRvxGNywwJ99Qcog5jDo/viewform)
