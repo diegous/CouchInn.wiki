@@ -26,4 +26,4 @@
 *  Se sube a esta wiki la transcripción de la segunda entrevista: [link](https://github.com/diegous/CouchInn/wiki/Entrevista-2-%28Transcripci%C3%B3n%29)
 *  Se crea la entrevista para usuario administrador: [link](https://docs.google.com/forms/d/1qfJMVohEiv231YohzMhyT6WfRvxGNywwJ99Qcog5jDo/viewform)
 
-*  Entrevista nro 1: [link](https://drive.google.com/open?id=1LBScH8267FfVIc7kfmjwWYnlttJ_4HEINqTTZXX_pgY)
+*  Entrevista nro 2: [link](https://drive.google.com/open?id=1LBScH8267FfVIc7kfmjwWYnlttJ_4HEINqTTZXX_pgY)
