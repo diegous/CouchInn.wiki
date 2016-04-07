@@ -6,7 +6,7 @@
 *  Condición de entrega: [link](https://drive.google.com/open?id=0BzzLWiSYYV7JN093OGhGWmo3RXdILVhsdGszMkN3S1lxbjlF)
 
 ## Martes 22/3/16
-*  Entrevista nro 1: [link](https://drive.google.com/open?id=17AxLob44YgO2mUZRDn_H7KVOQB20-9W5Y_5JtaDP4iI)
+*  Documento de entrevista nro 1: [link](https://drive.google.com/open?id=17AxLob44YgO2mUZRDn_H7KVOQB20-9W5Y_5JtaDP4iI)
 
 ## Jueves 31/3/16
 *  Segunda entrevista con el cliente.
@@ -25,5 +25,4 @@
 ## Miércoles 6/4/16
 *  Se sube a esta wiki la transcripción de la segunda entrevista: [link](https://github.com/diegous/CouchInn/wiki/Entrevista-2-%28Transcripci%C3%B3n%29)
 *  Se crea la entrevista para usuario administrador: [link](https://docs.google.com/forms/d/1qfJMVohEiv231YohzMhyT6WfRvxGNywwJ99Qcog5jDo/viewform)
-
-*  Entrevista nro 2: [link](https://drive.google.com/open?id=1LBScH8267FfVIc7kfmjwWYnlttJ_4HEINqTTZXX_pgY)
+*  Documento de entrevista nro 2: [link](https://drive.google.com/open?id=1LBScH8267FfVIc7kfmjwWYnlttJ_4HEINqTTZXX_pgY)
