@@ -27,3 +27,8 @@
 *  Se crea la entrevista para usuario administrador: [link](https://docs.google.com/forms/d/1qfJMVohEiv231YohzMhyT6WfRvxGNywwJ99Qcog5jDo/viewform)
 *  Documento de entrevista nro 2: [link](https://drive.google.com/open?id=1LBScH8267FfVIc7kfmjwWYnlttJ_4HEINqTTZXX_pgY)
 *  Envío de la primer entrega 
+
+## Sábado 9/4/16
+*  Se armó el diagrama conceptual: [link](https://drive.google.com/file/d/0B_14nVsNgLsSUlE5SGdnMmJVcjQ/view?usp=sharing)
+*  Se crearon las cuentas de Pivotal Tracker.
+*  Se crearon (sólo los tíulos) de 21 Historias de usuarios.
