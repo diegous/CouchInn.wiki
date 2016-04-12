@@ -17,7 +17,7 @@
 *  Se crea el cuestionario para perfil de usuario administrador: [link](http://goo.gl/forms/ZJSO6TcqC2)
 
 ## Lunes 4/4/16
-*  Se transcribe la segunda entrevista.
+*  Se transcribe la segunda entrevista. [link](https://github.com/diegous/CouchInn/wiki/Entrevista-2-(Transcripci%C3%B3n))
 
 ## Martes 5/4/16
 *  Se crea el cuestionario de requisitos no funcionales: [link](http://goo.gl/forms/KyYqM2Ob3d)
