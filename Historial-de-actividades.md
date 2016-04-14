@@ -17,18 +17,20 @@
 *  Se crea el cuestionario para perfil de usuario administrador: [link](http://goo.gl/forms/ZJSO6TcqC2)
 
 ## Lunes 4/4/16
-*  Se transcribe la segunda entrevista. [link](https://github.com/diegous/CouchInn/wiki/Entrevista-2-(Transcripci%C3%B3n))
+*  Se transcribe la segunda entrevista. [link](https://github.com/diegous/CouchInn/wiki/Entrevista-2-%28Transcripci%C3%B3n%29)
 
 ## Martes 5/4/16
 *  Se crea el cuestionario de requisitos no funcionales: [link](http://goo.gl/forms/KyYqM2Ob3d)
 
 ## Miércoles 6/4/16
-*  Se sube a esta wiki la transcripción de la segunda entrevista: [link](https://github.com/diegous/CouchInn/wiki/Entrevista-2-%28Transcripci%C3%B3n%29)
-*  Se crea la entrevista para usuario administrador: [link](https://docs.google.com/forms/d/1qfJMVohEiv231YohzMhyT6WfRvxGNywwJ99Qcog5jDo/viewform)
+*  Se crea el cuestionario para usuario administrador: [link](https://docs.google.com/forms/d/1qfJMVohEiv231YohzMhyT6WfRvxGNywwJ99Qcog5jDo/viewform)
 *  Documento de entrevista nro 2: [link](https://drive.google.com/open?id=1LBScH8267FfVIc7kfmjwWYnlttJ_4HEINqTTZXX_pgY)
-*  Envío de la primer entrega 
+*  Envío de la primer entrega ([archivo entregado](https://drive.google.com/file/d/0B_14nVsNgLsSeGZ4LUdKQXVrREU/view?usp=sharing))
 
 ## Sábado 9/4/16
 *  Se armó el diagrama conceptual: [link](https://drive.google.com/file/d/0B_14nVsNgLsSUlE5SGdnMmJVcjQ/view?usp=sharing)
 *  Se crearon las cuentas de Pivotal Tracker.
 *  Se crearon (sólo los tíulos) de 21 Historias de usuarios.
+
+## Jueves 14/4/16
+*  Audio de la cuarta entrevista: [link](https://drive.google.com/open?id=0B_14nVsNgLsSeDdxby14Tnc4bnM)
