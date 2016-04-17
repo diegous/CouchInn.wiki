@@ -34,3 +34,7 @@
 
 ## Jueves 14/4/16
 *  Audio de la cuarta entrevista: [link](https://drive.google.com/open?id=0B_14nVsNgLsSeDdxby14Tnc4bnM)
+*  Se completaron las historias de usuario.
+
+## Sábado 16/4/16
+*  Se crearon nuevas historias de usuario.
