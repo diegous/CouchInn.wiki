@@ -38,3 +38,7 @@
 
 ## Sábado 16/4/16
 *  Se crearon nuevas historias de usuario.
+*  Se completan las correcciones de la entrega 1 (entrevistas y srs)
+
+## Domingo 17/4/16
+*  xxxxx: [link](http://goo.gl/forms/wjP6Scs2NU)
