@@ -41,4 +41,4 @@
 *  Se completan las correcciones de la entrega 1 (entrevistas y srs)
 
 ## Domingo 17/4/16
-*  Re entrega 1 - Grupo 51 : [link](http://goo.gl/forms/wjP6Scs2NU)
+*  Envió de re entrega 1 - Grupo 51
