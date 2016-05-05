@@ -42,3 +42,19 @@
 
 ## Domingo 17/4/16
 *  Envió de re entrega 1 - Grupo 51
+
+## Jueves 21/4/16
+*  Consulta
+
+## Sábado 23/4/16
+*  Reunión grupal para avanzar sobre la entrega 4 (PGP).
+
+## Domingo 1/5/16
+*  Avances sobre entrega 4 (PGP).
+
+## Lunes 2/5/16
+*  Se reciben correcciones de entrega 3.
+*  Se realizan correcciones de entrega 3 agregando HU en Pivotal Tracker.
+
+## Miércoles 4/5/16
+*  Entrega 4.
