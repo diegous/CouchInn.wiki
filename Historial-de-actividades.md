@@ -47,14 +47,14 @@
 *  Consulta
 
 ## Sábado 23/4/16
-*  Reunión grupal para avanzar sobre la entrega 4 (PGP).
+*  Reunión grupal para avanzar sobre la entrega 3 (PGP).
 
 ## Domingo 1/5/16
-*  Avances sobre entrega 4 (PGP).
+*  Avances sobre entrega 3 (PGP).
 
 ## Lunes 2/5/16
-*  Se reciben correcciones de entrega 3.
-*  Se realizan correcciones de entrega 3 agregando HU en Pivotal Tracker.
+*  Se reciben correcciones de entrega 2.
+*  Se realizan correcciones de entrega 2 agregando HU en Pivotal Tracker.
 
 ## Miércoles 4/5/16
-*  Entrega 4.
+*  Entrega 3.
