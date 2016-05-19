@@ -58,3 +58,12 @@
 
 ## Miércoles 4/5/16
 *  Entrega 3.
+
+## Jueves 12/5/16
+*  Reunión grupal para debatir y completar entrega 3.
+
+## Martes 17/5/16
+*  Reunión grupal para terminar entrega 3.
+
+## Miércoles 18/5/16
+*  Se envió la entrega 3.
