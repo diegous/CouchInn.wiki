@@ -67,3 +67,18 @@
 
 ## Miércoles 18/5/16
 *  Se envió la entrega 3.
+
+## Jueves 19/5/16
+*  Consulta.
+
+## Lunes 23/5/16
+*  Reunión grupal.
+*  Se definieron los puntajes de las historias a realizar.
+*  Se asignó un Scrum Master.
+
+## Martes 24/5/16
+*  Se creó la base de datos.
+*  Se creó un primer documento de prueba en PHP.
+
+## Jueves 26/5/16
+*  Consulta.
