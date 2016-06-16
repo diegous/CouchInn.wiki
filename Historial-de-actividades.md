@@ -89,5 +89,6 @@
 Correr estas lineas en la consula SQL.
 ALTER TABLE couch_comments
 ADD COLUMN comment_answer TEXT NULL;
+
 ALTER TABLE couch_comments 
 CHANGE comment comment_question TEXT;
