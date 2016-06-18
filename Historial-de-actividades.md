@@ -76,17 +76,26 @@
 *  Se definieron los puntajes de las historias a realizar.
 *  Se asignó un Scrum Master.
 
-## Martes 24/5/16
+## Martes 24/05/16
 *  Se creó la base de datos.
 *  Se creó un primer documento de prueba en PHP.
+
+## Sábado 21/06/16
+*  Se designó a Diego Muñoa como scrum master del 1er. strint (30/05/2016 a 05/06/2016).
+*  Se asignan las tareas a los integrantes del grupo.
 
 ## Jueves 26/5/16
 *  Consulta.
 
+## Jueves 02/06/16
+*  Consulta y pre-demo del 1er. sprint con el cliente. 
+
+## Sábado 04/06/16
+*  Prime demo con el JTP (Cliente)
 
 ## Jueves 15/6/16
-*  Ajustar estrututa de la tabla COUCH_COMMENTS.
-Correr estas lineas en la consula SQL.
+*  Ajustar estructuta de la tabla COUCH_COMMENTS.
+Se corren estas lineas en la consula SQL.
 ALTER TABLE couch_comments
 ADD COLUMN comment_answer TEXT NULL;
 
