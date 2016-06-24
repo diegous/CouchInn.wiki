@@ -82,7 +82,7 @@
 
 ## Sábado 21/06/16
 *  Se designó a Diego Muñoa como scrum master del 1er. strint (30/05/2016 a 05/06/2016).
-*  Se asignan las tareas a los integrantes del grupo.
+*  Se planifican y asignan las tareas a los integrantes del proyecto.
 
 ## Jueves 26/5/16
 *  Consulta.
@@ -91,9 +91,13 @@
 *  Consulta y pre-demo del 1er. sprint con el cliente. 
 
 ## Sábado 04/06/16
-*  Prime demo con el JTP (Cliente)
+*  Primer demo con el JTP (Scrum Master Diego Muñoa).
 
-## Jueves 15/6/16
+## Miércoles 08/06/16
+*  Se designó a Matías Rodriguez como scrum master del 2er. strint (06/06/2016 a 24/06/2016).
+*  Se planifican y asignan las tareas a los integrantes del proyecto.
+
+## Jueves 15/06/16
 *  Ajustar estructuta de la tabla COUCH_COMMENTS.
 Se corren estas lineas en la consula SQL.
 ALTER TABLE couch_comments
@@ -101,3 +105,15 @@ ADD COLUMN comment_answer TEXT NULL;
 
 ALTER TABLE couch_comments 
 CHANGE comment comment_question TEXT;
+
+## Sábado 18/06/16
+*  Reunión del equipo para desarrollo de tareas conjuntas.
+
+## Martes 21/06/16
+*  Reunión del equipo para hacer una daily
+
+## Jueves 23/06/16
+*  Pre-demo del 2do sprint con el cliente
+
+## Viernes 24/06/16
+*  Segunda demo con el JTP (Scrum Master Matías Rodriguez)
