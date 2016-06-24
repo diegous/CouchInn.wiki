@@ -116,4 +116,5 @@ CHANGE comment comment_question TEXT;
 *  Pre-demo del 2do sprint con el cliente
 
 ## Viernes 24/06/16
+*  Daily previa a la demo
 *  Segunda demo con el JTP (Scrum Master Matías Rodriguez)
