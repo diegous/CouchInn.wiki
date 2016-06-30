@@ -81,7 +81,7 @@
 *  Se creó un primer documento de prueba en PHP.
 
 ## Sábado 21/06/16
-*  Se designó a Diego Muñoa como scrum master del 1er. strint (30/05/2016 a 05/06/2016).
+*  Se designó a Diego Muñoa como scrum master del 1er. sprint (30/05/2016 a 05/06/2016).
 *  Se planifican y asignan las tareas a los integrantes del proyecto.
 
 ## Jueves 26/5/16
@@ -94,7 +94,7 @@
 *  Primer demo con el JTP (Scrum Master Diego Muñoa).
 
 ## Miércoles 08/06/16
-*  Se designó a Matías Rodriguez como scrum master del 2er. strint (06/06/2016 a 24/06/2016).
+*  Se designó a Matías Rodriguez como scrum master del 2er. sprint (06/06/2016 a 24/06/2016).
 *  Se planifican y asignan las tareas a los integrantes del proyecto.
 
 ## Jueves 15/06/16
@@ -118,3 +118,6 @@ CHANGE comment comment_question TEXT;
 ## Viernes 24/06/16
 *  Daily previa a la demo
 *  Segunda demo con el JTP (Scrum Master Matías Rodriguez)
+
+## Jueves 30/06/16
+*  Audio de la consulta: [link](https://drive.google.com/open?id=0B_14nVsNgLsSck5ZSkc5bW41NTg)
