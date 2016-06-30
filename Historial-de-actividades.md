@@ -120,4 +120,4 @@ CHANGE comment comment_question TEXT;
 *  Segunda demo con el JTP (Scrum Master Matías Rodriguez)
 
 ## Jueves 30/06/16
-*  Consulta: [audio]https://drive.google.com/open?id=0B_14nVsNgLsSck5ZSkc5bW41NTg)
+*  Consulta: [audio](https://drive.google.com/open?id=0B_14nVsNgLsSck5ZSkc5bW41NTg)
