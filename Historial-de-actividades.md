@@ -129,3 +129,21 @@ CHANGE comment comment_question TEXT;
 ## Martes 05/07/16
 *  Daily del grupo de desarrollo.
 *  Reasignar tareas en el grupo.
+
+## Lunes 11/07/16
+*  Daily del grupo de desarrollo.
+*  Resolver problemas de desarrollo con grupo.
+
+## Martes 12/07/16
+*  Reunión grupal para repasar las tareas y armar casos de uso para la pre-demo del jueves 14/07/2016.
+*  Resolver problemas de desarrollo con grupo.
+
+## Miércoles 13/07/16
+*  Desarrollo de últimos ajustes al sistema CouchInn. 
+
+## Jueves 14/07/16
+*  Pre-demo del 3do sprint con el cliente.
+
+## Viernes 15/07/16
+*  Daily previa a la demo.
+*  Tercer demo con el JTP (Scrum Master Nahuel Di Criscio y Ezequiel Casanovas)
