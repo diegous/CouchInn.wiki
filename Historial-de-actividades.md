@@ -119,5 +119,13 @@ CHANGE comment comment_question TEXT;
 *  Daily previa a la demo
 *  Segunda demo con el JTP (Scrum Master Matías Rodriguez)
 
+## Sábado 25/06/16
+*  Se designó a Nahuel Di Criscio y Ezequiel Casanovas como scrum master del 3er. sprint (24/06/2016 al 11/07/2016).
+*  Se planifican, puntúan y asignan las tareas a los integrantes del proyecto.
+
 ## Jueves 30/06/16
 *  Consulta: [audio](https://drive.google.com/open?id=0B_14nVsNgLsSck5ZSkc5bW41NTg)
+
+## Martes 05/07/16
+*  Daily del grupo de desarrollo.
+*  Reasignar tareas en el grupo.
