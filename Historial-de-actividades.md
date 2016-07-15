@@ -143,6 +143,7 @@ CHANGE comment comment_question TEXT;
 
 ## Jueves 14/07/16
 *  Pre-demo del 3do sprint con el cliente.
+*  Reunión del grupo de desarrollo, por ajustes generales previos a la demo.
 
 ## Viernes 15/07/16
 *  Daily previa a la demo.
