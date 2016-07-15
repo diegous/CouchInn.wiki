@@ -144,7 +144,7 @@ CHANGE comment comment_question TEXT;
 ## Jueves 14/07/16
 *  Pre-demo del 3do sprint con el cliente.
 *  Reunión del grupo de desarrollo, por ajustes generales previos a la demo.
+*  Configuración y armado de los casos de usos para la demo.
 
 ## Viernes 15/07/16
-*  Daily previa a la demo.
-*  Tercer demo con el JTP (Scrum Master Nahuel Di Criscio y Ezequiel Casanovas)
+*  Repaso general para la demo.
